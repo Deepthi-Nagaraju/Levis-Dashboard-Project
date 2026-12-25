@@ -38,4 +38,4 @@ Levi’s recorded $120.4M in sales and $47.3M in operating profit across 2020 an
 ![Dashboard Snapshot 1](./Dashboard%20Snapshot%201.png)
 
 ## 📑 Project Presentation
-* [View Project Presentation (PDF)](./Data_Analyst_Project/Customer-Behaviour-Analysis-PPT.pdf)
+* [View Project Presentation (PDF)](./Levis-Dashboard-Project.pdf)
