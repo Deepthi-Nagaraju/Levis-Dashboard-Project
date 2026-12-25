@@ -32,3 +32,10 @@ An Excel dashboard that analyses Levi’s sales from January 2020 to December 20
 
 ## ✅ Conclusion
 Levi’s recorded $120.4M in sales and $47.3M in operating profit across 2020 and 2021. The West region, Men’s Street Footwear and West Gear led sales, while online was the largest sales method. These results can help guide decisions on products, retailers and regions.
+
+## 📊 Dashboard Preview
+
+![Dashboard Snapshot 1](./Dashboard%20Snapshot%201.png)
+
+## 📑 Project Presentation
+* [View Project Presentation (PDF)](./Data_Analyst_Project/Customer-Behaviour-Analysis-PPT.pdf)
